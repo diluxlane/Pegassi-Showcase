@@ -21,4 +21,6 @@ A Zyberlane concept project: a recreation of the Ascension EP website, rebuilt f
 - Concept project. Not affiliated with, endorsed by or sponsored by Pegassi or any rights holder. The music, artwork, film and marks belong to their respective owners.
 - Recreation by Zyberlane. Inspired by Gil Huybrecht (design) and Jesper Landberg (development).
 
+Presented by [Zyberlane](https://zyberlane.com).
+
 © 2026 Zyberlane
